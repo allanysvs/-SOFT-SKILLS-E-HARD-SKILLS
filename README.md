@@ -1,0 +1,2 @@
+# -SOFT-SKILLS-E-HARD-SKILLS
+trabalho 
